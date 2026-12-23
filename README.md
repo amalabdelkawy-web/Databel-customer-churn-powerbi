@@ -1,6 +1,7 @@
 # Databel Customer Churn Analysis (Power BI)
 
-![Dashboard](images/dashboard.png)
+<img width="932" height="645" alt="Screenshot 2026-12-23 193223" src="https://github.com/user-attachments/assets/df8b90f7-6424-4298-b3b3-9d999aff9650" />
+
 
 ## 1. Dataset: Databel - Data
 - **File:** `Databel - Data.csv` (CSV, comma-delimited, Windows-1252)
